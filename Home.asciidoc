@@ -7,4 +7,4 @@
 * analyzer library
 * simple service using the analyzer library
 
-include::content.adoc
+include::content.adoc[]
